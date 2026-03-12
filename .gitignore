@@ -1,0 +1,28 @@
+# Virtual Environment
+fedlearn/
+venv/
+env/
+.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data & Datasets (Prevent uploading large CSV files)
+data/*.csv
+TON_IoT.csv
+*.zip
+*.tar.gz
+
+# macOS Specific
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Results & Logs
+results/
+*.log
