@@ -12,7 +12,7 @@ def create_model(input_shape, num_classes):
         # RNN (LSTM) Layer
         layers.LSTM(64, return_sequences=False),
         
-        # Output Layer: num_classes determines the size (e.g., 10 for TON_IoT)
+        # Output Layer: num_classes determines the size 
         layers.Dense(32, activation='relu'),
         layers.Dense(num_classes, activation='softmax') # Softmax for multi-class
     ])

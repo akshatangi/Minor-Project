@@ -15,7 +15,7 @@ def start_fl_server(num_rounds=5):
         fraction_fit=1.0,
         min_fit_clients=2,
         min_available_clients=2,
-        evaluate_metrics_aggregation_fn=aggregate_metrics, # <-- Add this line
+        evaluate_metrics_aggregation_fn=aggregate_metrics,
     )
 
     fl.server.start_server(
